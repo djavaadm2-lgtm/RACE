@@ -14,5 +14,13 @@
     "server": "103.15.226.137",
     "icon": "",
     "private": 0
+  },
+  {
+    "cid": 111,
+    "name": "SUMSEL",
+    "id": "SUMSEL",
+    "server": "103.15.226.137",
+    "icon": "",
+    "private": 0
   }
 ]
