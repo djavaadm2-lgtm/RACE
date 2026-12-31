@@ -1,7 +1,7 @@
 [
   {
     "cid": 11,
-    "name": "LAMPUNG 🐘 TALK",
+    "name": "LAMPUNG 🐘 IP",
     "id": "LAMPUNG",
     "server": "103.180.167.75",
     "icon": "",
@@ -9,16 +9,8 @@
   },
   {
     "cid": 111,
-    "name": "LAMPUNG 2",
+    "name": "LAMPUNG 🐘🐘 IP",
     "id": "LAMPUNG #2",
-    "server": "103.15.226.137",
-    "icon": "",
-    "private": 0
-  },
-  {
-    "cid": 111,
-    "name": "SUMSEL",
-    "id": "SUMSEL",
     "server": "103.15.226.137",
     "icon": "",
     "private": 0
